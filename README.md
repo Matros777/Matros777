@@ -5,7 +5,7 @@
 I build production-grade AI agent systems end-to-end: agent runtimes with real tools, machine-to-machine
 payments over x402/USDC, browser automation, local-first deployments and clean web interfaces.
 
-[Website](https://x402-ai-agent.space/) · [AI Agent Terminal](https://github.com/Matros777/ai-agent-terminal) · [ClawHub](https://clawhub.ai/matros777) · [Blog](https://x402-ai-agent.space/blog/)
+[Website](https://x402-ai-agent.space/) · [AI Agent Terminal](https://github.com/Matros777/ai-agent-terminal) · [ClawHub](https://clawhub.ai/matros777) · [Blog](https://x402-ai-agent.space/blog/ai-agent-terminal?lang=en)
 
 ---
 
