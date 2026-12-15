@@ -1,4 +1,4 @@
-# Vitaliy K. · Matros777
+# Vitaliy K. Matros777
 
 **Senior software engineer · AI agents · x402 payments · automation**
 
