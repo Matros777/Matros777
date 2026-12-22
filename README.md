@@ -12,7 +12,7 @@ payments over x402/USDC, browser automation, local-first deployments and clean w
 ## Featured projects
 
 ### 🤖 AI Agent Terminal
-Self-hosted AI agent in a single Docker container — 35 built-in tools, MCP servers, Playwright browser,
+Self-hosted AI agent in a single Docker container — 36 built-in tools, MCP servers, Playwright browser,
 scheduled tasks with Telegram reports, skills and a terminal-style web UI (PWA).
 
 - Works with any OpenAI-compatible provider — Ollama, LM Studio, vLLM, DeepSeek, OpenRouter, Groq, ASI1
